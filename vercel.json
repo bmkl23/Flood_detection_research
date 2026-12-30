@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://5ycnd71120.execute-api.ap-south-1.amazonaws.com/dev/:path*" }
+  ]
+}
