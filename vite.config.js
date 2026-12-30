@@ -10,11 +10,4 @@ const proxy = {
   },
 }
 
-// WhatsApp needs a full image address. Vercel provides the live domain at build time.
-const host = process.env.VERCEL_PROJECT_PRODUCTION_URL
-const siteUrl = {
-  name: 'site-url',
-  transformIndexHtml: (html) => html.replaceAll('%SITE_URL%', host ? `https://${host}` : ''),
-}
-
-export default defineConfig({ plugins: [react(), siteUrl], server: { proxy }, preview: { proxy } })
+export default defineConfig({ plugins: [react()], server: { proxy }, preview: { proxy } })
