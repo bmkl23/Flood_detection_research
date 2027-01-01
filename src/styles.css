@@ -36,7 +36,10 @@ h1 em { font-style: normal; color: var(--gold); }
 .steps article { animation: rise .6s both; transition: transform .25s; }
 .steps article:hover { transform: translateY(-5px); }
 .steps span { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 700; }
-.trust { text-align: center; color: #4c6b82; padding-bottom: 32px; }
+.notice { display: flex; gap: 16px; align-items: flex-start; margin-top: 34px; padding: 20px 22px; background: #fff; border: 1px solid var(--line); border-left: 6px solid var(--blue); border-radius: 16px; box-shadow: 0 6px 20px #0b7bb810; animation: rise .6s .2s both; }
+.notice > svg { flex: none; }
+.notice h2 { margin: 0 0 6px; font-size: 1.1rem; color: var(--blue); }
+.notice p { margin: 0; color: #38566e; }
 
 dialog { position: fixed; width: min(440px, calc(100% - 28px)); max-height: 92vh; overflow: auto; border: 0; border-radius: 20px; padding: 28px; color: inherit; border-top: 6px solid var(--aqua); animation: pop .3s ease-out; }
 dialog::backdrop { background: #041d33b3; backdrop-filter: blur(4px); }

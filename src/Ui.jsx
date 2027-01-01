@@ -53,7 +53,10 @@ export function Credits() {
   if (!list.length) return null
   return (
     <p className="credits">
-      Photos: {list.map((c) => <a key={c.name} href={c.url} target="_blank" rel="noreferrer">{c.author} ({c.license})</a>)}
+      Photos:{' '}
+      {[...new Map(list.map((c) => [c.author, c])).values()].map((c) => (
+        <a key={c.name} href={c.url} target="_blank" rel="noreferrer">{c.author.split(' from ')[0]} ({c.license})</a>
+      ))}
     </p>
   )
 }
